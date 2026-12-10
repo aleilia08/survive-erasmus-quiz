@@ -1,0 +1,5 @@
+﻿.agents/
+.env
+.env.*
+node_modules/
+.vscode/
