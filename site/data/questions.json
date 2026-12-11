@@ -1,0 +1,165 @@
+[
+    {
+        "id":  "lisbon",
+        "topic":  "geography",
+        "prompt":  "You’re booking a trip to Portugal’s capital. Which city should you choose?",
+        "options":  [
+                        "Porto",
+                        "Lisbon",
+                        "Coimbra",
+                        "Faro"
+                    ],
+        "correctOptionIndex":  1,
+        "explanation":  "Lisbon is Portugal’s capital. It sits on the Tagus River and is a common starting point for trips around the country."
+    },
+    {
+        "id":  "coffee",
+        "topic":  "gastronomy",
+        "prompt":  "At a café in Lisbon, what are you ordering if you ask for a bica?",
+        "options":  [
+                        "A glass of milk",
+                        "A cup of tea",
+                        "An espresso",
+                        "A bottle of water"
+                    ],
+        "correctOptionIndex":  2,
+        "explanation":  "In Lisbon, bica is a local name for an espresso. Asking for an espresso also works.",
+        "portugueseTerms":  [
+                                "bica"
+                            ]
+    },
+    {
+        "id":  "thanks",
+        "topic":  "everyday Portuguese expressions",
+        "prompt":  "A classmate helps you find your lecture room. Which phrase means “thank you”?",
+        "options":  [
+                        "Com licença",
+                        "Até amanhã",
+                        "Bom dia",
+                        "Obrigado / Obrigada"
+                    ],
+        "correctOptionIndex":  3,
+        "explanation":  "The phrase means “thank you.” The two forms are traditionally chosen according to the gender of the person saying it.",
+        "portugueseTerms":  [
+                                "Com licença",
+                                "Até amanhã",
+                                "Bom dia",
+                                "Obrigado / Obrigada"
+                            ]
+    },
+    {
+        "id":  "tiles",
+        "topic":  "culture",
+        "prompt":  "What are the decorative tiles you’ll see on many Portuguese buildings called?",
+        "options":  [
+                        "Azulejos",
+                        "Tapetes",
+                        "Postais",
+                        "Talheres"
+                    ],
+        "correctOptionIndex":  0,
+        "explanation":  "Azulejos are glazed ceramic tiles. They decorate façades, station walls, and many other public spaces.",
+        "portugueseTerms":  [
+                                "Azulejos",
+                                "Tapetes",
+                                "Postais",
+                                "Talheres"
+                            ]
+    },
+    {
+        "id":  "timetable",
+        "topic":  "student life",
+        "prompt":  "You’re looking at a campus schedule in Portuguese. Which word means “timetable”?",
+        "options":  [
+                        "Bilhete",
+                        "Horário",
+                        "Recibo",
+                        "Janela"
+                    ],
+        "correctOptionIndex":  1,
+        "explanation":  "On campus, this word refers to a schedule or timetable. You may also see it on signs listing opening hours.",
+        "portugueseTerms":  [
+                                "Bilhete",
+                                "Horário",
+                                "Recibo",
+                                "Janela"
+                            ]
+    },
+    {
+        "id":  "platform",
+        "topic":  "practical everyday situations",
+        "prompt":  "Your train ticket lists a destination, but you need to find the platform. What should you check?",
+        "options":  [
+                        "The price printed on the ticket",
+                        "The arrivals board",
+                        "The departures board for your train",
+                        "The seat number"
+                    ],
+        "correctOptionIndex":  2,
+        "explanation":  "Look for your train’s destination, time, or number on the departures board. Check again if the platform changes."
+    },
+    {
+        "id":  "custard",
+        "topic":  "gastronomy",
+        "prompt":  "Which Portuguese pastry has a flaky shell and a custard filling?",
+        "options":  [
+                        "Pastel de nata",
+                        "Bolo de arroz",
+                        "Pão de ló",
+                        "Bolo rei"
+                    ],
+        "correctOptionIndex":  0,
+        "explanation":  "This custard tart is a Portuguese bakery staple. Try one with a little cinnamon if you like.",
+        "portugueseTerms":  [
+                                "Pastel de nata",
+                                "Bolo de arroz",
+                                "Pão de ló",
+                                "Bolo rei"
+                            ]
+    },
+    {
+        "id":  "atlantic",
+        "topic":  "geography",
+        "prompt":  "Which ocean borders mainland Portugal to the west?",
+        "options":  [
+                        "Indian Ocean",
+                        "Pacific Ocean",
+                        "Arctic Ocean",
+                        "Atlantic Ocean"
+                    ],
+        "correctOptionIndex":  3,
+        "explanation":  "The Atlantic borders the west coast of mainland Portugal. Madeira and the Azores are also in the Atlantic."
+    },
+    {
+        "id":  "help",
+        "topic":  "everyday Portuguese expressions",
+        "prompt":  "You’re lost and want to ask “Can you help me?” Which phrase should you use?",
+        "options":  [
+                        "Quanto custa?",
+                        "Pode ajudar-me?",
+                        "Onde é a saída?",
+                        "Que horas são?"
+                    ],
+        "correctOptionIndex":  1,
+        "explanation":  "This is a polite way to ask for help. You can follow it with your destination or show the person a map.",
+        "portugueseTerms":  [
+                                "Quanto custa?",
+                                "Pode ajudar-me?",
+                                "Onde é a saída?",
+                                "Que horas são?"
+                            ]
+    },
+    {
+        "id":  "office",
+        "topic":  "student life",
+        "prompt":  "You need help with Erasmus arrival paperwork. Which campus service is the best first contact?",
+        "options":  [
+                        "The campus gym",
+                        "The library loans desk",
+                        "The international relations office",
+                        "The student cafeteria"
+                    ],
+        "correctOptionIndex":  2,
+        "explanation":  "Your host institution’s international relations office can usually guide you through arrival paperwork or direct you to the right contact."
+    }
+]
