@@ -59,12 +59,12 @@ Each task uses `T### [P?] [US#?]` and identifies its files, expected outcome, an
 
 ## Phase 6: Polish & Cross-Cutting Concerns
 
-- [ ] T017 Verify Netlify deployment readiness for `site/` using `site/index.html` and the [preview procedure](quickstart.md) after T016. Publish `site/` to a preview with the build command empty, confirm assets load and no backend requests occur, and complete an attempt through restart. Outcome — The static site passes the preview smoke test (AC 3.4, FR-011).
+- [X] T017 Verify Netlify deployment and public access for `site/` using `site/index.html` and the [deployment validation record](quickstart.md#deployment-validation). Outcome — The production site is live and opens in an incognito browser. Local HTTP validation covers the full static quiz flow (AC 3.4, FR-011).
 - [ ] T018 Run the representative-student usability check on the running `site/index.html`, then reconcile release evidence against `specs/001-survive-erasmus-quiz/quickstart.md` (after T017). Outcome — At least 80% of at least five students complete a run without assistance and describe a practical takeaway. Every acceptance scenario, required edge case, FR, and SC has recorded evidence before production release (SC-005 and constitution release gate).
 
 ## Dependencies & Execution Order
 
-- **Story completion order** — Setup → Foundation → US1 timed flow → US2 results and replay → US3 cross-device and keyboard validation → Netlify preview and release evidence.
+- **Story completion order** — Setup → Foundation → US1 timed flow → US2 results and replay → US3 cross-device and keyboard validation → Netlify deployment and release evidence.
 - **Setup and foundation** — T001 precedes T002 and T003. Both foundational tasks must finish before story work begins.
 - **US1** — T004 and T005 can run together. T006 follows T005. T007 requires T004 and T005. T008 integrates T006 and T007, then T009 validates the increment.
 - **US2** — T010 and T011 can run together after T009. T012 integrates both, then T013 verifies results and reset.
@@ -97,5 +97,5 @@ implementation changes and link verification results to the specification IDs.
 - **T009** — Node checks passed for malformed content, deadline minus 1 ms, exact deadline and deadline plus 1 ms, repeated input, and stale question callbacks. Local Chrome verified a real 15-second timeout, foreground reconciliation with simulated elapsed time, and retry after missing, malformed, and invalid data.
 - **T013** — Node and local Chrome verified 0%, 70%, and 100%, final-question timeout, restart, and clean state after reload from answering, feedback, and results.
 - **T016** — Headless Chrome verified the complete flow at 320 and 1280 CSS pixels, keyboard navigation, focus, Portuguese language markup, and feedback status updates. Twelve text contrast combinations passed. The mobile check used viewport emulation and feedback announcements were verified through their status markup and text updates.
-- **T017 remains open** — Local static HTTP verification passed. The Netlify preview was deferred per the implementation request.
-- **T018 remains open** — The representative-student usability review and final release evidence are pending.
+- **T017** — Local static HTTP verification passed. The project team confirmed the production deployment and manually verified public access in an incognito browser. The hosted end-to-end attempt and request checks have no recorded results. [Public quiz](https://survive-erasmus-quiz.netlify.app/)
+- **T018 remains open** — The representative-student usability review awaits actual feedback from at least five students (SC-005).

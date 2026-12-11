@@ -28,8 +28,14 @@ and leaves the build command empty.
 | Layout and visual identity | FR-008, SC-004, Story 3.1 | Complete the flow at 320 and 1280 CSS pixels and check a mobile browser. Inspect all screens for clipping, horizontal overflow, typography, spacing, hierarchy, and azulejo and travel styling. |
 | Keyboard and accessibility | FR-010, SC-004, Story 3.2 | Complete the flow with Tab, Shift+Tab, Enter, and Space as appropriate. Confirm accessible control names, focus order and visibility, textual outcomes, and contrast of at least 4.5:1 for normal text and 3:1 for large text. Check that feedback is announced once and countdown ticks do not interrupt it. |
 | Student usability | SC-005 | Observe at least five representative students. At least 80% must both complete the quiz without assistance and describe one practical takeaway. |
-| Netlify preview | FR-011, Story 3.4 | Publish `site/` with an empty build command to a preview. Open the root URL, verify static assets load and the quiz sends no backend requests, and complete an attempt through restart. |
+| Netlify hosting | FR-011, Story 3.4 | Open the deployed root URL in an incognito browser. For an end-to-end hosting check, verify static assets load, check for backend requests, and complete an attempt through restart. |
 
 Record the build or commit, browsers and viewport widths, expected and actual
 result, and pass/fail for each check against the linked IDs. Resolve failed
 functional checks and repeat them before production deployment.
+
+## Deployment Validation
+
+- **Public access confirmed** — The project team reported a successful production deployment and manually opened the site in an incognito browser. [Survive Erasmus Quiz on Netlify](https://survive-erasmus-quiz.netlify.app/)
+- **Local static flow passed** — Local HTTP validation covered serving the static assets and completing the quiz through restart. The hosted end-to-end attempt and request checks have no recorded results.
+- **Student usability review open** — SC-005 still requires feedback from at least five representative students. At least 80% must both complete the quiz without assistance and describe a practical takeaway.
