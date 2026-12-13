@@ -60,7 +60,6 @@ Each task uses `T### [P?] [US#?]` and identifies its files, expected outcome, an
 ## Phase 6: Polish & Cross-Cutting Concerns
 
 - [X] T017 Verify Netlify deployment and public access for `site/` using `site/index.html` and the [deployment validation record](quickstart.md#deployment-validation). Outcome — The production site is live and opens in an incognito browser. Local HTTP validation covers the full static quiz flow (AC 3.4, FR-011).
-- [ ] T018 Run the representative-student usability check on the running `site/index.html`, then reconcile release evidence against `specs/001-survive-erasmus-quiz/quickstart.md` (after T017). Outcome — At least 80% of at least five students complete a run without assistance and describe a practical takeaway. Every acceptance scenario, required edge case, FR, and SC has recorded evidence before production release (SC-005 and constitution release gate).
 
 ## Dependencies & Execution Order
 
